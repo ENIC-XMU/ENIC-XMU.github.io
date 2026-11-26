@@ -1,6 +1,6 @@
 ---
 title: 课题组1篇论文被人工智能顶会IJCAI'2025接收
-date: 2025-04-29
+date: 2026-04-29
 tag: 论文发表
 abstract: 祝贺课题组谢锴、胡靖伟、黄日在IJCAI'2025上发表可重构电池网络工作！IJCAI会议全称为 International Joint Conference on Artificial Intelligence（国际人工智能联合会议），是人工智能领域的顶级学术会议。
 ---
