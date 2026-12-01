@@ -1,7 +1,29 @@
 [
     {
+        "id": 37,
+        "author": "Jingwei Hu, Ri Huang, Yuyao Chen, Qichuan Liu, Weining Shi, and <span class=\"font-bold text-labPrimary\">Zhihong Zhang*</span>",
+        "title": "STraN: Load Forecasting for Region Mobile EV Charging via Spatio-Temporal Transition-Aware Network",
+        "published": "The Forty-First AAAI Conference on Artificial Intelligence",
+        "publishedIn": "AAAI 2027",
+        "tag": "GNN, Dynamic Graph",
+        "link": "",
+        "desc": "CCF-A",
+        "year": "2026"
+    },
+    {
+        "id": 36,
+        "author": "Ri Huang, Jingwei Hu, Yuyao Chen, Chaobin Yang, Qichuan Liu, Weining Shi, and <span class=\"font-bold text-labPrimary\">Zhihong Zhang*</span>",
+        "title": "WavCIL: Wavelet Coefficient-Domain Invariant Learning for Dynamic Graph OOD Generalization",
+        "published": "The Forty-First AAAI Conference on Artificial Intelligence",
+        "publishedIn": "AAAI 2027",
+        "tag": "AI4Science, Energy Storage",
+        "link": "",
+        "desc": "CCF-A",
+        "year": "2026"
+    },
+    {
         "id": 34,
-        "author": "Jingwei Hu, Jiasong Chen, Zheng Fang, <span class=\"font-bold text-labPrimary\">Zhihong Zhang*</span>",
+        "author": "Jingwei Hu, Jiasong Chen, Zheng Fang, and <span class=\"font-bold text-labPrimary\">Zhihong Zhang*</span>",
         "title": "DGRAF: Observation-Quality-Aware Reinforcement Learning for Dynamic Reconfigurable Batteries",
         "published": "The Fortieth Annual Conference on Neural Information Processing Systems",
         "publishedIn": "NeurIPS 2026",
