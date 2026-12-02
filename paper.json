@@ -13,7 +13,7 @@
     {
         "id": 36,
         "author": "Ri Huang, Jingwei Hu, Yuyao Chen, Chaobin Yang, Qichuan Liu, Weining Shi, and <span class=\"font-bold text-labPrimary\">Zhihong Zhang*</span>",
-        "title": "WavCIL: Wavelet Coefficient-Domain Invariant Learning for Dynamic Graph OOD Generalization",
+        "title": "SPHERE: Spectral Prior Guided Hypergraph Expert Routing for Electrolyte Property Prediction",
         "published": "The Forty-First AAAI Conference on Artificial Intelligence",
         "publishedIn": "AAAI 2027",
         "tag": "AI4Science, Energy Storage",
