@@ -1,5 +1,16 @@
 [
     {
+        "id": 38,
+        "author": "Qichuan Liu, Chenfeng Zheng, Chentao Zhang, Tianke Xiang, Yuxuan Hu, Qinggang Zhang, and <span class=\"font-bold text-labPrimary\">Zhihong Zhang*</span>",
+        "title": "Guess First, Correct the Rest: Graph Speculative Retrieval for Multi-hop Reasoning",
+        "published": "The Fifteenth International Conference on Learning Representations",
+        "publishedIn": "ICLR 2027",
+        "tag": "RAG, Multi-Hop Reasoning",
+        "link": "",
+        "desc": "CCF-A",
+        "year": "2027"
+    },
+    {
         "id": 37,
         "author": "Jingwei Hu, Ri Huang, Yuyao Chen, Qichuan Liu, Weining Shi, and <span class=\"font-bold text-labPrimary\">Zhihong Zhang*</span>",
         "title": "STraN: Load Forecasting for Region Mobile EV Charging via Spatio-Temporal Transition-Aware Network",

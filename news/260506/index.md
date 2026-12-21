@@ -1,5 +1,5 @@
 ---
-title: 课题组1篇论文被机器学习三大会ICML'2026接收
+title: 课题组1篇论文被机器学习三大会之一ICML'2026接收
 date: 2026-05-06
 tag: 论文发表
 abstract: 祝贺课题组刘启川、胡雨璇、郑晨枫在ICML'2026上发表可靠图检索增强生成工作（可信检索增强AI系列工作之一）！ICML'2026会议全称为The Forty-Third International Conference on Machine Learning，在CCF学术推荐列表中被认定为A类会议。

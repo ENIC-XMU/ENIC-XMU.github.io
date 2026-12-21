@@ -1,5 +1,5 @@
 ---
-title: 课题组2篇论文被机器学习三大会NeurIPS'2026接收
+title: 课题组2篇论文被机器学习三大会之一NeurIPS'2026接收
 date: 2026-09-25
 tag: 论文发表
 abstract: 祝贺课题组胡靖伟、陈佳松和朱彦同、石伟宁、李可羿、谢晓燕等同学在NeurIPS'2026上发表可重构电池网络和动态图表示学习相关工作！NeurIPS会议全称为Conference on Neural Information Processing Systems，在CCF学术推荐列表中被认定为A类会议。
