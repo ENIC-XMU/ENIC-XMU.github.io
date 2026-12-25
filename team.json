@@ -45,8 +45,7 @@
         "photo": "photos/weining_shi.jpg",
         "name_zh": "石伟宁",
         "name_en": "Weining SHI",
-        "desc": "2023级工程专项博士\n(与张庆刚老师联合培养)",
-        "tag": "国家电网"
+        "desc": "2023级专业型博士\n(与张庆刚老师联合培养)"
     },
     {
         "person_id": "chi_xu",
@@ -54,8 +53,7 @@
         "photo": "photos/chi_xu.jpg",
         "name_zh": "徐迟",
         "name_en": "Chi XU",
-        "desc": "2024级工程专项博士",
-        "tag": "国家电网"
+        "desc": "2024级专业型博士"
     },
     {
         "person_id": "jie_zhang",
@@ -63,8 +61,7 @@
         "photo": "photos/jie_zhang.jpg",
         "name_zh": "张杰",
         "name_en": "Jie ZHANG",
-        "desc": "2025级工程专项博士",
-        "tag": "国家电网"
+        "desc": "2025级专业型博士"
     },
     {
         "person_id": "yurou_zhang",
@@ -72,8 +69,7 @@
         "photo": "photos/yurou_zhang.jpg",
         "name_zh": "张雨柔",
         "name_en": "Yurou ZHANG",
-        "desc": "2025级工程专项博士",
-        "tag": "国家电网"
+        "desc": "2025级专业型博士"
     },
     {
         "person_id": "yantong_zhu",
@@ -81,8 +77,7 @@
         "photo": "photos/yantong_zhu.jpg",
         "name_zh": "朱彦同",
         "name_en": "Yantong ZHU",
-        "desc": "2025级工程专项博士",
-        "tag": "国家电网"
+        "desc": "2025级专业型博士"
     },
     {
         "person_id": "zhenhan_chen",
@@ -130,8 +125,7 @@
         "photo": "photos/chentao_zhang.jpg",
         "name_zh": "张辰涛",
         "name_en": "Chentao ZHANG",
-        "desc": "2024级工程专项硕士",
-        "tag": "国家电网"
+        "desc": "2024级专业型硕士"
     },
     {
         "person_id": "gefei_zhang",
@@ -139,8 +133,7 @@
         "photo": "photos/gefei_zhang.jpg",
         "name_zh": "张舸飞",
         "name_en": "Gefei ZHANG",
-        "desc": "2024级工程专项硕士",
-        "tag": "中国电科"
+        "desc": "2024级专业型硕士"
     },
     {
         "person_id": "chenfeng_zheng",
@@ -156,8 +149,7 @@
         "photo": "photos/yuxuan_hu.jpg",
         "name_zh": "胡雨璇",
         "name_en": "Yuxuan HU",
-        "desc": "2025级工程专项硕士",
-        "tag": "国家电网"
+        "desc": "2025级专业型硕士"
     },
     {
         "person_id": "ri_huang",
@@ -229,8 +221,7 @@
         "photo": "photos/keyi_li.jpg",
         "name_zh": "李可羿",
         "name_en": "Keyi LI",
-        "desc": "2026级工程专项硕士",
-        "tag": "国家电网"
+        "desc": "2026级专业型硕士"
     },
     {
         "person_id": "shan_mo",
@@ -246,8 +237,7 @@
         "photo": "photos/xiaoyan_xie.jpg",
         "name_zh": "谢晓燕",
         "name_en": "Xiaoyan XIE",
-        "desc": "2026级工程专项硕士",
-        "tag": "国家电网"
+        "desc": "2026级专业型硕士"
     },
     {
         "person_id": "junyi_yan",
@@ -255,7 +245,6 @@
         "photo": "photos/junyi_yan.jpg",
         "name_zh": "颜俊逸",
         "name_en": "Junyi YAN",
-        "desc": "2026级工程专项硕士",
-        "tag": "国家电网"
+        "desc": "2026级专业型硕士"
     }
 ]
